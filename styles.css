@@ -1,0 +1,105 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+.nav{
+    height: 50px;
+    width: 100%;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#image{
+    display: flex;
+    justify-content: center;
+    margin-top: 5rem;
+    align-items: center;
+    gap: 3rem;
+}
+#image1{
+    height: 165px;
+    width: 165px;
+    object-fit: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100px;
+}
+#image1 img{
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 100px;
+}
+#image1:hover{
+  background-color: black;
+}
+#image2{
+  height: 165px;
+    width: 165px;
+    object-fit: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100px;
+}
+#image2 img{
+ width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 100px;
+}
+#image2:hover{
+ background-color: black;
+}
+#image3{
+  height: 165px;
+    width: 165px;
+    object-fit: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100px;
+}
+#image3 img{
+  width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 100px;
+}
+#image3:hover{
+    background-color: black;
+}
+#score{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    margin-top: 3rem;
+    gap: 5rem;
+}
+#you-value{
+    font-size: 3rem;
+    margin-left: 1rem;
+    margin-top: 1rem;
+}
+#comp-value{
+    font-size: 3rem;
+    margin-left: 1rem;
+    margin-top: 1rem;
+}
+.msg-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#msg{
+    background-color: black;
+    color: white;
+    font-size: 1.5rem;
+    display: inline;
+    padding: 0.8rem;
+    border-radius: 30px;
+}
